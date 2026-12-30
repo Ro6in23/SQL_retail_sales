@@ -1,4 +1,5 @@
 # Retail Sales Analysis SQL Project
+An end-to-end SQL data analytics project transforming 1,997 retail point-of-sale transactions into actionable business intelligence across merchandising, customer demographics, seasonality, and store shift operations.
 
 ## Project Overview
 
